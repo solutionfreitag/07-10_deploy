@@ -1,0 +1,24 @@
+{
+  "name": "Freitag Solution - KI-Automatisierung Schweiz",
+  "short_name": "Freitag Solution",
+  "description": "Professionelle KI-Automatisierung für Schweizer KMU",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1E40AF",
+  "theme_color": "#1E40AF",
+  "icons": [
+    {
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ],
+  "lang": "de-CH",
+  "scope": "/",
+  "orientation": "portrait-primary"
+}
